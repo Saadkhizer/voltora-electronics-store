@@ -1,49 +1,49 @@
 import { motion } from 'framer-motion'
-import { Activity, ShieldCheck, Zap, BarChart3, GitBranch, Bell } from 'lucide-react'
+import { Truck, ShieldCheck, RefreshCw, Headphones, CreditCard, Zap } from 'lucide-react'
 
 const features = [
   {
-    icon: Activity,
-    title: 'Real-time dashboards',
-    body: 'Watch your metrics update the instant events happen — no refresh, no waiting.',
-  },
-  {
-    icon: BarChart3,
-    title: 'No-code queries',
-    body: 'Build complex segments and funnels with a point-and-click builder anyone can use.',
-  },
-  {
-    icon: Zap,
-    title: 'Sub-second speed',
-    body: 'A columnar engine returns answers across billions of rows in under a second.',
+    icon: Truck,
+    title: 'Free fast shipping',
+    body: 'Free 2-day delivery on every order, with same-day dispatch on items ordered before 4pm.',
   },
   {
     icon: ShieldCheck,
-    title: 'Secure by design',
-    body: 'SOC 2 Type II, SSO, and row-level access controls keep your data locked down.',
+    title: '2-year warranty',
+    body: 'Every device is covered by a full 2-year warranty, backed by the manufacturer and us.',
   },
   {
-    icon: GitBranch,
-    title: 'Plug-and-play SDKs',
-    body: 'Drop in our SDKs for web, mobile, and backend and start streaming events in minutes.',
+    icon: RefreshCw,
+    title: '30-day easy returns',
+    body: 'Changed your mind? Send it back within 30 days for a no-questions-asked full refund.',
   },
   {
-    icon: Bell,
-    title: 'Smart alerts',
-    body: 'Anomaly detection flags the spikes and dips that matter before they cost you.',
+    icon: Headphones,
+    title: '24/7 expert support',
+    body: 'Real humans who know the gear are a chat or call away, any hour of any day.',
+  },
+  {
+    icon: CreditCard,
+    title: 'Secure checkout',
+    body: 'Encrypted payments and buyer protection, plus flexible pay-in-4 financing options.',
+  },
+  {
+    icon: Zap,
+    title: 'Price-match promise',
+    body: 'Find it cheaper elsewhere and we will match the price — quality gear without the markup.',
   },
 ]
 
 const Features = () => {
   return (
-    <section id="features" className="relative bg-black py-24 px-4 sm:px-6 lg:px-8">
+    <section id="features" className="relative scroll-mt-20 bg-black py-24 px-4 sm:px-6 lg:px-8">
       <div className="max-w-7xl mx-auto">
         <div className="max-w-2xl mx-auto text-center mb-16">
           <h2 className="text-3xl md:text-5xl font-light mb-4">
-            Everything you need to understand your product
+            Why shop with Voltora
           </h2>
           <p className="text-gray-400">
-            One platform to collect, explore, and act on every event your users generate.
+            Premium electronics, backed by service that stays with you long after checkout.
           </p>
         </div>
 

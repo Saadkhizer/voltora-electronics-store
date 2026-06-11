@@ -1,0 +1,88 @@
+// Product catalog for the Voltora storefront. Edit/extend this list to change
+// what shows up in the Shop grid — each item flows into the cart as-is.
+// `image` is the product photo; `emoji` is the fallback shown if the image
+// fails to load (and the compact thumbnail used in the cart dropdown).
+const IMG = '?auto=format&fit=crop&w=600&h=600&q=80'
+
+export const products = [
+  {
+    id: 'aurora-x1',
+    name: 'Aurora X1 Smartphone',
+    category: 'Phones',
+    price: 899,
+    oldPrice: 1099,
+    rating: 4.8,
+    emoji: '📱',
+    image: 'https://images.unsplash.com/photo-1511707171634-5f897ff02aa9' + IMG,
+    badge: 'Best seller',
+  },
+  {
+    id: 'nimbus-pro-14',
+    name: 'Nimbus Pro 14 Laptop',
+    category: 'Laptops',
+    price: 1499,
+    rating: 4.9,
+    emoji: '💻',
+    image: 'https://images.unsplash.com/photo-1496181133206-80ce9b88a853' + IMG,
+    badge: 'New',
+  },
+  {
+    id: 'echo-buds-2',
+    name: 'Echo Buds 2 Earphones',
+    category: 'Audio',
+    price: 149,
+    oldPrice: 199,
+    rating: 4.6,
+    emoji: '🎧',
+    image: 'https://images.unsplash.com/photo-1572569511254-d8f925fe2cbb' + IMG,
+  },
+  {
+    id: 'pulse-watch-s',
+    name: 'Pulse Watch S',
+    category: 'Wearables',
+    price: 299,
+    rating: 4.7,
+    emoji: '⌚',
+    image: 'https://images.unsplash.com/photo-1546868871-7041f2a55e12' + IMG,
+  },
+  {
+    id: 'vision-4k-cam',
+    name: 'Vision 4K Action Cam',
+    category: 'Cameras',
+    price: 379,
+    oldPrice: 449,
+    rating: 4.5,
+    emoji: '📷',
+    image: 'https://images.unsplash.com/photo-1502920917128-1aa500764cbd' + IMG,
+  },
+  {
+    id: 'boom-360-speaker',
+    name: 'Boom 360 Speaker',
+    category: 'Audio',
+    price: 129,
+    rating: 4.6,
+    emoji: '🔊',
+    image: 'https://images.unsplash.com/photo-1608043152269-423dbba4e7e1' + IMG,
+  },
+  {
+    id: 'cinema-55-tv',
+    name: 'Cinema 55" OLED TV',
+    category: 'TVs',
+    price: 1199,
+    oldPrice: 1399,
+    rating: 4.8,
+    emoji: '📺',
+    image: 'https://images.unsplash.com/photo-1593359677879-a4bb92f829d1' + IMG,
+    badge: 'Deal',
+  },
+  {
+    id: 'arcade-one-console',
+    name: 'Arcade One Console',
+    category: 'Gaming',
+    price: 499,
+    rating: 4.9,
+    emoji: '🎮',
+    image: 'https://images.unsplash.com/photo-1486401899868-0e435ed85128' + IMG,
+    badge: 'Hot',
+  },
+]

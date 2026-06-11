@@ -6,37 +6,37 @@ const AVATAR = '?auto=format&fit=crop&w=128&h=128&q=80'
 const testimonials = [
   {
     quote:
-      'We replaced three internal dashboards with Lumina in a week. Our PMs finally answer their own data questions instead of pinging engineering.',
+      'Ordered the Nimbus Pro 14 on a Tuesday and it landed Thursday, perfectly packed. Fastest laptop I have owned and the price beat everyone else.',
     name: 'Sara Chen',
-    role: 'VP Product, Northwind',
+    role: 'Verified buyer · Laptops',
     avatar: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330' + AVATAR,
   },
   {
     quote:
-      'Sub-second queries across hundreds of millions of events. Our analysts stopped pre-aggregating everything and just explore freely now.',
+      'The Echo Buds 2 sound incredible and a stem stopped charging after a month — support shipped a replacement overnight, no hassle at all.',
     name: 'Marcus Reid',
-    role: 'Head of Data, Loop',
+    role: 'Verified buyer · Audio',
     avatar: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e' + AVATAR,
   },
   {
     quote:
-      'The anomaly alerts caught a checkout regression before a single customer complained. That one save paid for the whole year.',
+      'I have bought a phone, a watch and a 4K cam from Voltora now. The 2-year warranty and easy returns are why I keep coming back.',
     name: 'Aisha Khan',
-    role: 'Engineering Lead, Cargo',
+    role: 'Verified buyer · Wearables',
     avatar: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80' + AVATAR,
   },
 ]
 
 const Testimonials = () => {
   return (
-    <section id="testimonials" className="relative bg-black py-24 px-4 sm:px-6 lg:px-8">
+    <section id="reviews" className="relative scroll-mt-20 bg-black py-24 px-4 sm:px-6 lg:px-8">
       <div className="max-w-7xl mx-auto">
         <div className="max-w-2xl mx-auto text-center mb-16">
           <h2 className="text-3xl md:text-5xl font-light mb-4">
-            Loved by data-driven teams
+            Loved by thousands of customers
           </h2>
           <p className="text-gray-400">
-            Thousands of teams trust Lumina to make sense of their product data.
+            Over 50,000 orders shipped and a 4.8★ average rating across the store.
           </p>
         </div>
 

@@ -1,24 +1,28 @@
-import { Globe, Mail, MessageCircle } from 'lucide-react'
+import { Globe, Mail, MessageCircle, Zap } from 'lucide-react'
 
 const columns = [
-  { title: 'Product', links: ['Features', 'Pricing', 'Integrations', 'Changelog'] },
-  { title: 'Company', links: ['About', 'Careers', 'Blog', 'Contact'] },
-  { title: 'Resources', links: ['Docs', 'API', 'Status', 'Community'] },
+  { title: 'Shop', links: ['Phones', 'Laptops', 'Audio', 'Wearables', 'Deals'] },
+  { title: 'Support', links: ['Track order', 'Shipping', 'Returns', 'Warranty'] },
+  { title: 'Company', links: ['About', 'Careers', 'Stores', 'Contact'] },
 ]
 
 const Footer = () => {
   return (
-    <footer className="relative border-t border-white/10 bg-black px-4 sm:px-6 lg:px-8 py-16">
+    <footer
+      id="contact"
+      className="relative scroll-mt-20 border-t border-white/10 bg-black px-4 sm:px-6 lg:px-8 py-16"
+    >
       <div className="max-w-7xl mx-auto grid gap-10 md:grid-cols-[2fr_1fr_1fr_1fr]">
         <div>
           <div className="flex items-center gap-2 text-xl font-bold">
-            <svg width="28" height="28" viewBox="0 0 40 40" fill="none">
-              <path d="M20 5L5 20L20 35L35 20L20 5Z" stroke="white" strokeWidth="2" />
-            </svg>
-            <span>Lumina</span>
+            <span className="inline-flex h-7 w-7 items-center justify-center rounded-lg bg-gradient-to-br from-indigo-500 to-purple-600">
+              <Zap className="h-4 w-4 text-white" />
+            </span>
+            <span>Voltora</span>
           </div>
           <p className="mt-4 max-w-xs text-sm text-gray-400">
-            Product analytics that turn raw events into decisions your whole team can act on.
+            Premium electronics with free shipping, a 2-year warranty, and 30-day easy
+            returns on every order.
           </p>
           <div className="mt-6 flex gap-4 text-gray-400">
             <a href="#" aria-label="Website" className="hover:text-white transition-colors">
@@ -50,7 +54,7 @@ const Footer = () => {
       </div>
 
       <div className="max-w-7xl mx-auto mt-12 border-t border-white/10 pt-8 text-center text-sm text-gray-500">
-        © {new Date().getFullYear()} Lumina, Inc. All rights reserved.
+        © {new Date().getFullYear()} Voltora, Inc. All rights reserved.
       </div>
     </footer>
   )
